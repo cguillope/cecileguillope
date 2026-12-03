@@ -3,7 +3,9 @@ title: "Jardins"
 order: 1
 in_menu: true
 ---
-- Vous aimez votre jardin et vous recherchez de nouvelles **idées**, 
+![Texte décrivant l'image]({% link images/TEST.png %})
+
+- Vous recherchez de nouvelles **idées**, 
 - Vous réfléchissez à mieux **équilibrer l’entretien** de votre jardin en fonction de votre temps à y consacrer ou de vos capacités,  
 - Vous souhaitez gérer vos eaux pluviales à la parcelle et **déconnecter vos gouttières**, 
 - Vos vous demandez comment créer des **massifs** peu gourmands en eau, florifères et favorables aux pollinisateurs,
@@ -19,7 +21,7 @@ in_menu: true
 - **Diagnostic et expertise du lieu** (capacité d’entretien, ressources présentes sur place, clés de gestion, indicateurs floristiques, liens avec la maison et ses habitants, compréhension de l’environnement, nature ordinaire, analyse climatique et du cycle de l'eau...)
 - **Identification et organisation des besoins**
 - **Partage d'idées**, co-conception
-- **Conseils et sensibilisation**  
+ 
 
 - **Devis** sur demande
 
