@@ -4,7 +4,6 @@ order: 1
 in_menu: true
 ---
 ![Texte décrivant l'image]({% link images/TEST.png %})
-
 - Vous recherchez de nouvelles **idées**, 
 - Vous réfléchissez à mieux **équilibrer l’entretien** de votre jardin en fonction de votre temps à y consacrer ou de vos capacités,  
 - Vous souhaitez gérer vos eaux pluviales à la parcelle et **déconnecter vos gouttières**, 
