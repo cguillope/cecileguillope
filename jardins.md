@@ -5,11 +5,11 @@ in_menu: true
 ---
 ![Illustration d'un conseil jardin1]({% link images/CONSEIL_JARDIN1.png %})
 ![Illustration d'un conseil jardin2]({% link images/CONSEIL_JARDIN2.png %})
-
 ### Prêt à vous faire accompagner pour une (re)composition personnalisée de votre jardin ?
 
 **Contactez-moi** au **06 28 07 90 61**
 
+### Lancez-vous !
 - Vous recherchez de nouvelles **idées**, 
 - Vous réfléchissez à mieux **équilibrer l’entretien** de votre jardin en fonction de votre temps à y consacrer ou de vos capacités,  
 - Vous souhaitez gérer vos eaux pluviales à la parcelle et **déconnecter vos gouttières**, 
@@ -19,3 +19,5 @@ in_menu: true
 - Vous rechercher comment **ombrager et apporter de la fraicheur** à votre terrasse ou à votre façade Sud ou à vous **protéger des vents**,
 
 ![Exemples d'accompagnement]({% link images/PAGE2.png %}) 
+
+Exemples d'accompagnement de (re)composition personnalisée de leurs jardins 
