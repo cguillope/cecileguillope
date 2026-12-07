@@ -3,7 +3,8 @@ title: "Jardins"
 order: 1
 in_menu: true
 ---
-![Détail d'un conseil jardin]({% link images/CONSEIL_JARDIN.png %})
+![Illustration d'un conseil jardin1]({% link images/CONSEIL_JARDIN1.png %})
+![Illustration d'un conseil jardin2]({% link images/CONSEIL_JARDIN2.png %})
 
 ### Prêt à vous faire accompagner pour une (re)composition personnalisée de votre jardin ?
 
