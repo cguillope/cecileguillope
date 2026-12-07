@@ -20,4 +20,5 @@ in_menu: true
 
 ![Exemples d'accompagnement]({% link images/PAGE2.png %}) 
 
+**Avant / Après**
 Exemples d'accompagnement de (re)composition personnalisée de leurs jardins 
