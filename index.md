@@ -1,5 +1,5 @@
 ---
-title: "PAYSAGES mM"
+title: "A propos"
 order: 0
 in_menu: true
 ---
