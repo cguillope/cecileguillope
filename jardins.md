@@ -4,7 +4,8 @@ order: 1
 in_menu: true
 ---
 ![Illustration d'un conseil]({% link images/CONSEIL JARDIN.png %})
-**Et ensuite ? **
+
+**Et ensuite ?**
 Je vous envoie une synthèse de notre rencontre : feuille de route, illustration d'une idée, un plan de plantation... Pour que vous aménagiez vou-même votre jardin, à votre rythme
 
 **Envie d'aller plus loin ?**
