@@ -15,7 +15,7 @@ J'aspire à :
 
 <a href="https://cecileguillope.fr/jardins.html" class="bouton">Votre jardin</a>
 
-![Exemples]({% link images/APROPOS2.png %}) 
+![Exemples]({% link images/A PROPOS11.png %}) 
 
 <a href="https://cecileguillope.fr/espaces%20publics%20et%20collectifs.html" class="bouton">Collectivités, associations</a>
   
