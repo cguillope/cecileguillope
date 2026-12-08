@@ -6,12 +6,12 @@ in_menu: true
 ![Etapes d'un conseil]({% link images/CONSEILJARDIN.png %})
 
 **Et ensuite ?**
-Je vous envoie une synthèse de notre rencontre : feuille de route, illustration d'une idée, un plan de plantation... Pour que vous aménagiez vou-même votre jardin, à votre rythme
+Je vous envoie une synthèse de notre rencontre : feuille de route, illustration d'une idée, un plan de plantation... Pour que vous aménagiez vous-même votre jardin, à votre rythme.
 
 **Envie d'aller plus loin ?**
 ![les possibilité pour aller plus loin]({% link images/CONSEIL JARDIN2.png %})
 
-**Prêt à vous faire accompagner pour une (re)composition personnalisée de votre jardin ?**
+***Prêt à vous faire accompagner pour une (re)composition personnalisée de votre jardin ?***
 
 **Contactez-moi** au **06 28 07 90 61**
 
