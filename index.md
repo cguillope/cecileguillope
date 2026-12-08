@@ -12,9 +12,11 @@ J'aspire à :
 - Transmettre des modes d'emploi techniques et valoriser vos savoir-faire, **agir à petits pas et mettre la main à la pâte** 
 
 ![Images jardins]({% link images/APROPOS1.png %})
+
 <a href="https://cecileguillope.fr/jardins.html" class="bouton">Votre jardin</a>
 
 ![Exemples]({% link images/APROPOS2.png %}) 
+
 <a href="https://cecileguillope.fr/espaces%20publics%20et%20collectifs.html" class="bouton">Collectivités, associations</a>
   
 <a href="https://cecileguillope.fr/etudes.html" class="bouton">Professionnels</a> 
