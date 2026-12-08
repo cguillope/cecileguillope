@@ -16,8 +16,3 @@ J'aspire à :
 
 ### Collectivités, associations, professionnels
 ![Exemples d'accompagnements]({% link images/PAGE1.png %}) 
-
-### Particuliers, associations et collectivités, partageons nos compétences et nos idées pour :
-- vos projets de **massifs, jardins, parcs, espaces collectifs, espaces verts** 
-- vos études **de faisabilité et de programmation** 
-- vos **ateliers d'expérimentation** 
