@@ -3,15 +3,14 @@ title: "Jardins"
 order: 1
 in_menu: true
 ---
-**Prêt à vous faire accompagner pour une (re)composition personnalisée de votre jardin ? **
 ![Illustration d'un conseil]({% link images/CONSEIL JARDIN.png %})
 **Et ensuite ? **
 Je vous envoie une synthèse de notre rencontre : feuille de route, illustration d'une idée, un plan de plantation... Pour que vous aménagiez vou-même votre jardin, à votre rythme
 
-**Envie d'aller plus loin ?  **
+**Envie d'aller plus loin ?**
 ![Illustration d'un conseil]({% link images/CONSEIL JARDIN2.png %})
 
-### Prêt à vous faire accompagner pour une (re)composition personnalisée de votre jardin ?
+**Prêt à vous faire accompagner pour une (re)composition personnalisée de votre jardin ?**
 
 **Contactez-moi** au **06 28 07 90 61**
 
