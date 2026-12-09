@@ -15,7 +15,7 @@ Je vous envoie une synthèse de notre rencontre : feuille de route, illustration
 
 **Contactez-moi** au **06 28 07 90 61**
 
-<p class="encart">**Avant / Après**
+<p class="encart">Avant / Après
 Exemples d'accompagnement de (re)composition personnalisée de leurs jardins</p> 
 
 **Alice recherchait...**
