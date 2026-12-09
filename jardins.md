@@ -15,10 +15,10 @@ Je vous envoie une synthèse de notre rencontre : feuille de route, illustration
 
 **Contactez-moi** au **06 28 07 90 61**
 
-**Avant / Après**
-Exemples d'accompagnement de (re)composition personnalisée de leurs jardins 
+<p class="encart">**Avant / Après**
+Exemples d'accompagnement de (re)composition personnalisée de leurs jardins</p> 
 
-**Alice recherchait**
+**Alice recherchait...**
 - Un coin terrasse plus **ombragé et frais** suite à la canicule
 - A **assainir un pied de mur humide** qui réceptionnait les eaux de ruissellement de la terrasse 
 - A jardiner un **massif** peu gourmand en eau, florifère et favorable aux pollinisateurs, tout en réemployant ses "boutures" réalisées au fil de l'eau, des ses rencontres et de ses coups de cœur
