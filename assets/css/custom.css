@@ -2,7 +2,7 @@
     --couleur-primaire : #753785;
 }
 
-.site-title {
+header .site-title.site-title {
     display: inline-block;
     flex-shrink: 0;
     width: 60px;
