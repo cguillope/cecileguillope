@@ -10,9 +10,8 @@ Je vous envoie une synthèse de notre rencontre : feuille de route, illustration
 
 **Envie d'aller plus loin ?**
 ![les possibilité pour aller plus loin]({% link images/CONSEIL JARDIN2.png %})
-|Accompagnement|Accompagnement|Mise en relation|  
-|à la réalisation    |technique           |avec une entreprise|
-|                        |                         |de paysage|
+| Accompagnement à la réalisation | Accompagnement technique | Mise en relation avec une entreprise de paysage|  
+
 |:-------------------:|:---------------:| ---------------:|
 | Ce texte         | ce texte        | Ce texte        |
 | est aligné       | est             | est aligné      |
