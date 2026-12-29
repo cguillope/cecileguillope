@@ -10,6 +10,13 @@ Je vous envoie une synthèse de notre rencontre : feuille de route, illustration
 
 **Envie d'aller plus loin ?**
 ![les possibilité pour aller plus loin]({% link images/CONSEIL JARDIN2.png %})
+|Accompagnement|Accompagnement|Mise en relation|  
+|à la réalisation    |technique           |avec une entreprise|
+|                        |                         |de paysage|
+|:-------------------:|:---------------:| ---------------:|
+| Ce texte         | ce texte        | Ce texte        |
+| est aligné       | est             | est aligné      |
+| à gauche         | centré          | à droite        |
 
 <p class="encart">Prêt à vous faire accompagner pour une (re)composition personnalisée de votre jardin ?</p>
 
