@@ -1,5 +1,5 @@
 ---
-title: "A propos"
+title: "Paysages micro-Macro"
 order: 0
 in_menu: true
 ---
