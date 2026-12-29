@@ -30,6 +30,10 @@ Je vous envoie une synthèse de notre rencontre : feuille de route, illustration
   </div>
 </div>
 
+| Accompagnement à la réalisation | Accompagnement technique | Mise en relation avec une entreprise de paysage |
+|:-----------------:|:---------------:|:---------------:|
+| Nous jardinons ensemble | Je réalise un carnet technique pour vous permettre de créer votre jardin vous-même à votre rythme | Qui mettra en œuvre votre projet de jardin |
+
 
 <p class="encart">Prêt à vous faire accompagner pour une (re)composition personnalisée de votre jardin ?</p>
 
