@@ -1,3 +1,14 @@
 :root {
     --couleur-primaire : #753785;
 }
+
+.site-title {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    background: url("../../images/logo.svg") no-repeat left center / contain;
+    overflow: hidden;
+    white-space: nowrap;
+    text-indent: 100%;
+}
