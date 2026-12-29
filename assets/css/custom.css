@@ -3,12 +3,11 @@
 }
 
 header .site-title.site-title {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
     flex-shrink: 0;
-    width: 60px;
-    height: 60px;
-    background: url("../../images/logo.svg") no-repeat left center / contain;
-    overflow: hidden;
-    white-space: nowrap;
-    text-indent: 100%;
+    box-sizing: border-box;
+    min-height: 60px;
+    padding-left: 72px;
+    background: url("../../images/logo.svg") no-repeat left center / 60px 60px;
 }
