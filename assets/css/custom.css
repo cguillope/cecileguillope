@@ -9,5 +9,5 @@ header .site-title.site-title {
     box-sizing: border-box;
     min-height: 60px;
     padding-left: 72px;
-    background: url("../../images/logo.svg") no-repeat left calc(50% - 8px) / 60px 60px;
+    background: url("../../images/logo.svg") no-repeat left calc(50% - 10px) / 60px 60px;
 }
