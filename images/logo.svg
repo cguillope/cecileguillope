@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 1182 1182" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-8099.684571,-70.513411)">
+        <g id="_7" affinity:id="7" transform="matrix(1,0,0,1,8099.684571,70.513411)">
+            <rect x="0" y="0" width="1181.102" height="1181.102" style="fill:none;"/>
+            <g transform="matrix(1,0,0,1,-58.700859,-167.629615)">
+                <g transform="matrix(1,0,0,1,-1225.173049,0)">
+                    <path d="M1697.614,1122.047C1697.614,943.005 1642.966,774.486 1579.504,649.606C1516.042,524.727 1485.546,491.832 1520.449,472.441C1555.351,453.05 1578.096,443.354 1815.724,649.606C2053.353,443.354 2076.098,453.05 2111,472.441C2145.902,491.832 2115.407,524.727 2051.945,649.606C1988.483,774.486 1933.834,945.261 1933.834,1122.047" style="fill:none;stroke:white;stroke-width:62.5px;"/>
+                </g>
+                <g transform="matrix(-1,0,0,1,1179.540697,0)">
+                    <g transform="matrix(1,0,0,1,-1340.81516,0)">
+                        <path d="M2076.286,892.424C2090.723,864.711 2165.171,863.732 2181.825,935.483C2192.918,983.28 2166.025,1045.287 2166.025,1122.047" style="fill:none;stroke:white;stroke-width:62.5px;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,-1340.81516,0)">
+                        <path d="M2284.135,1122.047C2284.135,1044.769 2290.83,1039.231 2304.411,990.067C2329.708,898.493 2229.748,849.8 2181.825,935.483" style="fill:none;stroke:white;stroke-width:62.5px;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,-1340.81516,0)">
+                        <path d="M2284.135,1122.047C2284.135,1044.769 2290.83,1039.231 2304.411,990.067C2329.708,898.493 2318.705,941.164 2334.901,874.927" style="fill:none;stroke:white;stroke-width:62.5px;"/>
+                    </g>
+                </g>
+                <g transform="matrix(1,0,0,1,-3666.155359,0)">
+                    <path d="M4492.927,1122.047C4492.927,1005.372 4512.481,791.207 4670.092,590.551C4707.736,542.626 4817.148,483.135 4758.481,640.052C4684.139,838.894 4509.405,944.882 4509.405,944.882" style="fill:none;stroke:white;stroke-width:62.5px;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,-3666.155359,0)">
+                    <path d="M4492.927,1122.047C4492.927,1005.372 4512.481,791.207 4670.092,590.551C4707.736,542.626 4743.787,503.497 4757.47,484.954" style="fill:none;stroke:white;stroke-width:62.5px;"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
