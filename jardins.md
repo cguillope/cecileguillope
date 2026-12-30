@@ -9,26 +9,7 @@ in_menu: true
 Je vous envoie une synthèse de notre rencontre : feuille de route, illustration d'une idée, un plan de plantation... Pour que vous aménagiez vous-même votre jardin, à votre rythme.
 
 **Envie d'aller plus loin ?**
-![les possibilité pour aller plus loin]({% link images/CONSEIL JARDIN2.png %})
-<div class="grille-jardin">
-  <!-- Colonne 1 -->
-  <div class="colonne-jardin">
-    <p class="vert-bouteille">Accompagnement à la réalisation</p>
-    <p class="texte-noir">Nous jardinons ensemble</p>
-  </div>
 
-  <!-- Colonne 2 -->
-  <div class="colonne-jardin">
-    <p class="violet-aubergine">Accompagnement technique</p>
-    <p class="texte-noir">Je réalise un carnet technique pour vous permettre de créer votre jardin vous-même à votre rythme</p>
-  </div>
-
-  <!-- Colonne 3 -->
-  <div class="colonne-jardin">
-    <p class="vert-bouteille">Mise en relation avec une entreprise de paysage</p>
-    <p class="texte-noir">Qui mettra en œuvre votre projet de jardin</p>
-  </div>
-</div>
 
 | Accompagnement à la réalisation | Accompagnement technique | Mise en relation avec une entreprise de paysage |
 |:-----------------:|:---------------:|:---------------:|
