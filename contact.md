@@ -5,6 +5,7 @@ in_menu: true
 ---
 ![numéro de téléphone 0628079061 et adresse mail]({% link images/CONTACT2.png %}) 
 
+
 En 2027, je crée mon activité de **_paysagiste-conceptrice_** au sein de la Coopérative d'Activité et d'Emploi CAE HÊTRES, modèle d’entreprise créatif et innovant s’appuyant sur Loi n°2014-856 du 31 juillet 2014 relative à l’économie sociale et solidaire.  
 Cette coopération n'est pas anodine, elle fait suite à la perte de mon emploi de paysagiste conseiller au C|A.U.E de La Manche en novembre 2025. Les collectivités et les particuliers se souviendront peut-être de cette structure associative bien particulière. Sensibiliser et accompagnement la démarche de projet d’un territoire ou d’un jardin nécessitaient de réinterrogeant la question première des porteurs de projets dans une approche patrimoniale, écologique, fonctionnelle, participative mais aussi financière, dans une approche systémique objective.
 
