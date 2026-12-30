@@ -3,7 +3,7 @@ title: "Jardins"
 order: 2
 in_menu: true
 ---
-### **<span style="color: #753785">Le déroulé d'un conseil jardin**
+### <span style="color: #753785">Le déroulé d'un conseil jardin
 <span style="color: #2a6442">_Prévoir une demi-journée ensemble dans votre jardin_
 
 ![Etapes d'un conseil]({% link images/CONSEILJARDIN.png %})
