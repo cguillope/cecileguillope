@@ -11,7 +11,7 @@ J'aspire à :
 - Porter une vision partagée, jongler avec les contraintes et leviers existants, **agir dans nos paysages** 
 - Transmettre des modes d'emploi techniques et valoriser vos savoir-faire, **agir à petits pas et mettre la main à la pâte** 
 
- <p class="encart">[Qui suis-je ?] (https://cecileguillope.fr/contact.html)</p>  
+ <p class="encart"> ![Qui suis-je ?](https://cecileguillope.fr/contact.html) </p>  
 
 ![Images jardins]({% link images/APROPOS1.png %})
 
