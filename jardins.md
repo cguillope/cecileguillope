@@ -23,7 +23,7 @@ Je vous envoie une synthèse de notre rencontre : feuille de route, illustration
 
 **Contactez-moi** au **06 28 07 90 61** ou par mail **cecile.guillope@gmail.com**
 
-### **<span style="color: #753785">Je les ai accompagné dans la (re)composition personnalisée de leur jardin**
+### <span style="color: #753785">Je les ai accompagné dans la (re)composition personnalisée de leur jardin
 
 
 **Alice recherchait...**
