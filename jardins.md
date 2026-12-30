@@ -13,7 +13,7 @@ Je vous envoie une synthèse de notre rencontre : feuille de route, illustration
 
 ### **Envie d'aller plus loin ?**
 
-| <span style="color: red">Accompagnement à la réalisation</span> | Accompagnement technique | Mise en relation avec une entreprise de paysage |
+| <span style="color: #753785">Accompagnement à la réalisation</span> | Accompagnement technique | Mise en relation avec une entreprise de paysage |
 |:-----------------:|:---------------:|:---------------:|
 | Nous jardinons ensemble | Je réalise un carnet technique pour vous permettre de créer votre jardin vous-même à votre rythme | Qui mettra en œuvre votre projet de jardin |
 
