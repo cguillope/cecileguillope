@@ -3,15 +3,15 @@ title: "Jardins"
 order: 2
 in_menu: true
 ---
-### <span style="color: #753785">Le déroulé d'un conseil jardin
-<span style="color: #2a6442">_Prévoir une demi-journée ensemble dans votre jardin_
+## <span style="color: #753785">Le déroulé d'un conseil jardin
+### <span style="color: #2a6442">_Prévoir une demi-journée ensemble dans votre jardin_
 
-![Etapes d'un conseil]({% link images/CONSEILJARDIN.png %})
+![Etapes d'un conseil]({% link images/CROQUIS.png %})
 
-# **Et ensuite ?**
+**Et ensuite ?**  
 Je vous envoie une synthèse de notre rencontre : feuille de route, illustration d'une idée, un plan de plantation... Pour que vous aménagiez vous-même votre jardin, à votre rythme.
 
-### **<span style="color: #2a6442">Envie d'aller plus loin ?**
+## <span style="color: #2a6442">Envie d'aller plus loin ?
 
 <span style="color: #753785">1. Accompagnement à la réalisation</span> : _nous jardinons ensemble_
 
