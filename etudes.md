@@ -1,6 +1,6 @@
 ---
 title: "Etudes"
-order: 3
+order: 4
 in_menu: true
 ---
 - **Au sein d’une équipe pluridisciplinaire**, en accompagnement des compétences en architecture, espace public (VRD), expertise en arboriculture, espace naturel, urbanisme culturel...

@@ -1,6 +1,6 @@
 ---
 title: "Espaces publics et collectifs"
-order: 2
+order: 3
 in_menu: true
 ---
 - Vous vous souciez de la **qualité des ambiances** de votre village, 

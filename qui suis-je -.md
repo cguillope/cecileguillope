@@ -1,6 +1,6 @@
 ---
 title: "Qui suis-je ?"
-order: 6
+order: 5
 in_menu: true
 ---
 Au sein Je crée mon activité de paysagiste conceptrice au service des particuliers, des collectivités et des associations suite à la fermeture du C|A.U.E de La Manche en novembre 2025. 
