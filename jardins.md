@@ -3,13 +3,15 @@ title: "Jardins"
 order: 1
 in_menu: true
 ---
+### **Le déroulé d'un conseil jardin**
+_Prévoir une demi-journée ensemble dans votre jardin_
+
 ![Etapes d'un conseil]({% link images/CONSEILJARDIN.png %})
 
-**Et ensuite ?**
+### **Et ensuite ?**
 Je vous envoie une synthèse de notre rencontre : feuille de route, illustration d'une idée, un plan de plantation... Pour que vous aménagiez vous-même votre jardin, à votre rythme.
 
-**Envie d'aller plus loin ?**
-
+### **Envie d'aller plus loin ?**
 
 | Accompagnement à la réalisation | Accompagnement technique | Mise en relation avec une entreprise de paysage |
 |:-----------------:|:---------------:|:---------------:|
